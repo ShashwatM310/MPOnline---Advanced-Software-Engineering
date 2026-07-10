@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <link rel = "stylesheet" href = "style.css">
+        <link href = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel = "stylesheet">
+        <title> Course Management </title>
+    </head>
+    <body>
+        <!-- Login View -->
+        <div id = "login-view" class = "view active">
+            <div class = "login-card">
+                <h2> Admin Login </h2>
+                <p> Please enter your admin credentials. </p>
+                <form id = "login-form">
+                    <div class = "input-group">
+                        <label for = "username"> Username </label>
+                        <input type = "text" id = "username" placeholder = "Enter Username" required>
+                    </div>
+                    <div class = "input-group">
+                        <label for = "password"> Password </label>
+                        <input type = "password" id = "password" placeholder = "Enter Password" required>
+                    </div>
+                    <div id = "login-error" class = "error-msg"> Invalid credentials. </div>
+                    <button type = "submit" class = "btn"> Login </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Dashboard View -->
+        <div id = "dashboard-view" class = "view">
+            <header>
+                <div class = "header-content">
+                    <h2> Course Management Dashboard </h2>
+                    <button id = "logout-btn" class = "btn btn-outline"> Logout </button>
+                </div>
+            </header>
+
+            <main>
+                <div class = "table-container">
+                    <table id = "course-table">
+                        <thead>
+                            <tr>
+                                <th> Student Name(ID) </th>
+                                <th> Course Title </th>
+                                <th> Status </th>
+                            </tr>
+                        </thead>
+                        <tbody id = "course-tbody"></tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+    </body>
+    <script src = "script.js"></script>
+</html>

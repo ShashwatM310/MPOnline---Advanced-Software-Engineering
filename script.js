@@ -25,7 +25,7 @@ function checkLoginState() {
     const username = document.getElementById("username").value;
     isLoggedIn = localStorage.getItem('isAdminLoggedIn') === 'true';
     if (isLoggedIn) {
-        // alert("You are logged in as " + username);
+        alert("You are logged in as " + username);
         showDashboard();
     } else {
         showLogin();
